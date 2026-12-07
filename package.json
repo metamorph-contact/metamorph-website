@@ -10,10 +10,11 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1"
+    "preview": "vite preview --host 127.0.0.1",
+    "deploy": "pnpm build && wrangler deploy"
   },
   "devDependencies": {
-    "vite": "8.1.5"
+    "vite": "8.1.5",
+    "wrangler": "4.171.1"
   }
 }
-

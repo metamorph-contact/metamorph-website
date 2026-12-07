@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "metamorph-website",
+  "account_id": "0b9becbefd6dd631977aa501af7afbe6",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    {
+      "pattern": "metamorphlabs.ai",
+      "custom_domain": true
+    }
+  ]
+}

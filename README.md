@@ -15,3 +15,11 @@ pnpm dev
 pnpm build
 ```
 
+## Deploy
+
+The production site is deployed as a Cloudflare Worker with static assets and
+serves `metamorphlabs.ai` as its custom domain.
+
+```sh
+pnpm deploy
+```
